@@ -1,0 +1,14 @@
+# personal media / datasets / secrets — never commit
+*.mp4
+*.mov
+*.mkv
+dataset/**/*.jpg
+dataset/**/*.jpeg
+dataset/**/*.png
+dataset/**/*.webp
+*_qa/
+__pycache__/
+*.onnx
+.env
+*token*
+*secret*

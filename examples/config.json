@@ -1,0 +1,11 @@
+{
+  "video": "target.mp4",
+  "dataset": "dataset",
+  "output": "swapped.mp4",
+  "model": "inswapper",
+  "partial_face": "soft",
+  "protect_ranges": [[0, 28]],
+  "ramp_ranges": [],
+  "upscale": 1.0,
+  "crf": 20
+}
